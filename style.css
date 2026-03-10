@@ -1,0 +1,225 @@
+/* ==========================================================================
+   Small Biz Enter - Liquid Excellence (V4)
+   ========================================================================== */
+
+/* Variables */
+:root {
+    --abyssal-blue: #02040a;
+    --liquid-copper: #b87333;
+    --copper-glow: rgba(184, 115, 51, 0.3);
+    --ivory: #f5f5f7;
+    --text-muted: rgba(245, 245, 247, 0.6);
+    --border-soft: rgba(184, 115, 51, 0.15);
+}
+
+/* Base Styles */
+body {
+    background-color: var(--abyssal-blue);
+    color: var(--ivory);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+.serif-font {
+    font-family: 'Libre Bodoni', serif;
+    font-weight: 400;
+}
+
+/* Navigation - Floating Blade */
+.nav-v4 {
+    background: rgba(2, 4, 10, 0.7);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border-bottom: 1px solid var(--border-soft);
+    padding: 1.5rem 0;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-v4.scrolled {
+    padding: 1rem 0;
+    background: rgba(2, 4, 10, 0.9);
+}
+
+.brand-v4 {
+    font-family: 'Libre Bodoni', serif;
+    font-size: 1.8rem;
+    color: var(--ivory) !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-link-v4 {
+    color: var(--text-muted) !important;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.nav-link-v4:hover {
+    color: var(--liquid-copper) !important;
+}
+
+/* Cinematic Hero */
+.hero-v4 {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-top: 80px;
+}
+
+.hero-v4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30vh;
+    background: linear-gradient(to top, var(--abyssal-blue), transparent);
+    z-index: 2;
+}
+
+.hero-title-v4 {
+    font-size: 6rem;
+    line-height: 1;
+    margin-bottom: 2rem;
+}
+
+.copper-text {
+    color: var(--liquid-copper);
+}
+
+.hero-sub {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    max-width: 500px;
+    margin-bottom: 3.5rem;
+    font-weight: 300;
+}
+
+.hero-visual-v4 {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-art-v4 {
+    width: 110%;
+    height: 110%;
+    object-fit: cover;
+    filter: drop-shadow(0 0 50px var(--copper-glow));
+    mask-image: radial-gradient(circle, black 50%, transparent 100%);
+    -webkit-mask-image: radial-gradient(circle, black 50%, transparent 100%);
+}
+
+/* Buttons - Sculpted */
+.btn-v4 {
+    background: transparent;
+    border: 1px solid var(--liquid-copper);
+    color: var(--liquid-copper);
+    padding: 1.1rem 2.8rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-v4:hover {
+    background: var(--liquid-copper);
+    color: var(--abyssal-blue);
+    box-shadow: 0 10px 40px var(--copper-glow);
+}
+
+.btn-v4-fill {
+    background: var(--liquid-copper);
+    color: var(--abyssal-blue);
+}
+
+/* Sections */
+section {
+    padding: 160px 0;
+}
+
+/* Services Grid - Minimalist Elevation */
+.service-item-v4 {
+    border-left: 1px solid var(--border-soft);
+    padding: 3rem;
+    height: 100%;
+    transition: all 0.4s ease;
+}
+
+.service-item-v4:hover {
+    background: rgba(184, 115, 51, 0.03);
+    border-left-color: var(--liquid-copper);
+}
+
+.service-icon-v4 {
+    font-size: 2.5rem;
+    color: var(--liquid-copper);
+    margin-bottom: 2.5rem;
+    display: block;
+}
+
+/* Textured Backgrounds */
+.bg-textured {
+    background-image: url('v4_brushed_copper_texture_1773141116074.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.bg-textured::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(2, 4, 10, 0.92);
+}
+
+/* About Layout - Depth */
+.about-visual-v4 {
+    position: relative;
+}
+
+.about-img-v4 {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border: 1px solid var(--border-soft);
+}
+
+.experience-float-v4 {
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    background: var(--abyssal-blue);
+    border: 1px solid var(--liquid-copper);
+    padding: 3rem;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title-v4 {
+        font-size: 3.5rem;
+    }
+
+    section {
+        padding: 100px 0;
+    }
+
+    .experience-float-v4 {
+        position: static;
+        margin-top: 30px;
+    }
+}
